@@ -4,14 +4,23 @@ Developer in Taiwan, building practical AI tools for daily work.
 
 ## What I'm building
 
+### multi-llm-agent (built Dec 2026)
+[multi-llm-agent](https://github.com/ntuc1167/multi-llm-agent) — a lightweight multi-model AI agent in pure Python (stdlib only). Routes tasks to the right model by difficulty, chains models (draft → critique → revise), and compares the same prompt across models side by side. Built-in DeepSeek Flash and Pro; any OpenAI-compatible endpoint works via config.
+
 ### DeepSeek Workbench (built Nov 2026)
-A web workbench for working with the DeepSeek API: three modes — writing, coding, and research — plus a task queue. It fetches the model list live from the API, supports HTML webpage output with preview and download, file upload (DOCX / PDF / MD / XLSX / PPTX / JPG, up to 30 MB) as model context, thinking-mode controls, and result export to DOCX / MD / TXT / XLSX / HTML.
+[deepseek-workbench](https://github.com/ntuc1167/deepseek-workbench) — a web workbench for working with the DeepSeek API: three modes — writing, coding, and research — plus a task queue. It fetches the model list live from the API, supports HTML webpage output with preview and download, file upload (DOCX / PDF / MD / XLSX / PPTX / JPG, up to 30 MB) as model context, thinking-mode controls, and result export to DOCX / MD / TXT / XLSX / HTML.
+
+### Nantou 115 Subsidy Query (built Dec 2026)
+[nantou-115-subsidy-query](https://github.com/ntuc1167/nantou-115-subsidy-query) — a single-file tool for Nantou County schools to check their subsidy approval results for toilet-area security cameras and anti-pinhole detection devices. Each school's data is encrypted per-school (PBKDF2 + AES-GCM); the source contains no school names, codes, or amounts in plaintext. Live: https://nantou-115-subsidy-query-59299.web.app/
+
+### Nantou Disaster Damage Reporting (built Dec 2026)
+[edu119](https://github.com/ntuc1167/edu119) — a reporting system for Nantou County elementary and junior high schools to file natural-disaster damage and funding requests after a disaster, so the education department can arrange emergency repairs. Live: https://edu119.lovable.app
 
 ### AstrBot on LINE (in progress)
 Deploying the open-source AstrBot chatbot framework to a LINE official account, with the DeepSeek API as the model backend, hosted on an Oracle Cloud Always Free VM.
 
 ## Stack
-TypeScript · React · Bun · Drizzle
+TypeScript · React · Python · Bun · Drizzle
 
 ## Elsewhere
 - X: [@ntuc1167](https://x.com/ntuc1167)
