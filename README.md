@@ -1,6 +1,8 @@
 # A CHA
 
-Developer in Taiwan, building practical AI tools for daily work.
+I'm a developer working in education administration in Nantou County, Taiwan. My day job is surveying what schools need and turning stacks of forms and reports into decisions — so I build the tools I wish existed: small, practical systems that make school and department work faster and less error-prone.
+
+Most of what I build is for real users, not demos: subsidy result lookups, disaster damage reporting, budget review registration, and conference sign-ups — tools that schools and colleagues actually open and use. I also build AI tools, like a multi-model agent that routes, chains, and compares LLMs, and a workbench for working with the DeepSeek API. I like shipping things that work, keeping them simple, and open-sourcing what I can. Right now I'm exploring multi-model agent workflows and bringing AI into everyday public-sector work, where the hardest part is often the mindset, not the technology.
 
 ## What I'm building
 
