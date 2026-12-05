@@ -14,7 +14,10 @@ Developer in Taiwan, building practical AI tools for daily work.
 [nantou-115-subsidy-query](https://github.com/ntuc1167/nantou-115-subsidy-query) — a single-file tool for Nantou County schools to check their subsidy approval results for toilet-area security cameras and anti-pinhole detection devices. Each school's data is encrypted per-school (PBKDF2 + AES-GCM); the source contains no school names, codes, or amounts in plaintext. Live: https://nantou-115-subsidy-query-59299.web.app/
 
 ### Nantou Disaster Damage Reporting (built Dec 2026)
-[edu119](https://github.com/ntuc1167/edu119) — a reporting system for Nantou County elementary and junior high schools to file natural-disaster damage and funding requests after a disaster, so the education department can arrange emergency repairs. Live: https://edu119.lovable.app
+[edu119](https://github.com/ntuc1167/edu119) — a reporting system for Nantou County elementary and junior high schools to file natural-disaster damage and funding requests after a disaster, so the education department can arrange emergency repairs. The repo now includes EDU119 2.0, a single-file rebuild (HTML + CSS + JavaScript, IndexedDB) deployable to GitHub Pages. Live: https://edu119.lovable.app
+
+### Budget Review Registration (built Dec 2026)
+[budget-review-registration](https://github.com/ntuc1167/budget-review-registration) — a registration system for school construction project budget reviews (first review / re-review), shared in real time across department sections with a single Google Sheet and 80 slots, auto-syncing every 10 seconds. Live: https://script.google.com/macros/s/AKfycby8Clby6AXkRhpGojJSy7Y1gB2BKkCc2chngY-9U8MV_QpaPk5qCMEJEAzA1lG5ohQ/exec
 
 ### AstrBot on LINE (in progress)
 Deploying the open-source AstrBot chatbot framework to a LINE official account, with the DeepSeek API as the model backend, hosted on an Oracle Cloud Always Free VM.
