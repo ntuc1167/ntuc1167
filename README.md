@@ -19,6 +19,9 @@ Developer in Taiwan, building practical AI tools for daily work.
 ### Budget Review Registration (built Dec 2026)
 [budget-review-registration](https://github.com/ntuc1167/budget-review-registration) — a registration system for school construction project budget reviews (first review / re-review), shared in real time across department sections with a single Google Sheet and 80 slots, auto-syncing every 10 seconds. Live: https://script.google.com/macros/s/AKfycby8Clby6AXkRhpGojJSy7Y1gB2BKkCc2chngY-9U8MV_QpaPk5qCMEJEAzA1lG5ohQ/exec
 
+### Principals' Conference Registration (built Dec 2026)
+[nantou-principals-registration](https://github.com/ntuc1167/nantou-principals-registration) — registration system for the Nantou County principals' conference day-2 group activities: front-desk registration with a four-level identity picker, activity quotas and license plates, lookup/modify/cancel, and an admin panel with Excel export. Full-stack (TanStack Start + React + Supabase, migrations included).
+
 ### AstrBot on LINE (in progress)
 Deploying the open-source AstrBot chatbot framework to a LINE official account, with the DeepSeek API as the model backend, hosted on an Oracle Cloud Always Free VM.
 
