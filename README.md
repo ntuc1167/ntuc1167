@@ -24,6 +24,21 @@ Most of what I build is for real users, not demos: subsidy result lookups, disas
 ### Principals' Conference Registration (built Dec 2026)
 [nantou-principals-registration](https://github.com/ntuc1167/nantou-principals-registration) — registration system for the Nantou County principals' conference day-2 group activities: front-desk registration with a four-level identity picker, activity quotas and license plates, lookup/modify/cancel, and an admin panel with Excel export. Full-stack (TanStack Start + React + Supabase, migrations included).
 
+### Typhoon Activity Report (built Jul 2026)
+[nantou-typhoon-activity-report](https://github.com/ntuc1167/nantou-typhoon-activity-report) — schools report outdoor activities during Typhoon Bavi so the education department can track affected activities, schools, and headcounts, with a public summary dashboard and admin page.
+
+### Typhoon Overnight-Stay Report (built Jul 2026)
+[nantou-typhoon-stay-report](https://github.com/ntuc1167/nantou-typhoon-stay-report) — schools report students and staff staying overnight on campus during typhoons for safety monitoring.
+
+### Disaster Drill Workshop (built Aug 2026)
+[disaster-drill-workshop-115](https://github.com/ntuc1167/disaster-drill-workshop-115) — online workshop guiding schools through writing matrix-style disaster response drill scripts for National Disaster Prevention Day.
+
+### Campus Security Survey (built Sep 2026)
+[campus-security-survey-115](https://github.com/ntuc1167/campus-security-survey-115) — survey system for campus security personnel and budgets at public elementary and junior high schools, with department review, correction, and aggregation.
+
+### Budget Review Guide
+[budget-review-guide](https://github.com/ntuc1167/budget-review-guide) — guidance site for reviewing school construction budget documents, combining AI prompt templates, professional-association re-review, and official filing procedures.
+
 ### AstrBot on LINE (in progress)
 Deploying the open-source AstrBot chatbot framework to a LINE official account, with the DeepSeek API as the model backend, hosted on an Oracle Cloud Always Free VM.
 
