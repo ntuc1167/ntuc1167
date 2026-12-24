@@ -6,6 +6,9 @@ Most of what I build is for real users, not demos: subsidy result lookups, disas
 
 ## What I'm building
 
+### Nantou Power Survey (built Dec 2026)
+[nantou-power-survey](https://github.com/ntuc1167/nantou-power-survey) — a county-wide survey system for schools to report electricity-management adoption (tariff plans, contract capacity, power factor), with an admin backend, correction workflow, and export that matches the audit office's original survey tables. FastAPI + SQLite. Live: https://nantou-power-survey.plvs8899.workers.dev
+
 ### multi-llm-agent (built Dec 2026)
 [multi-llm-agent](https://github.com/ntuc1167/multi-llm-agent) — a lightweight multi-model AI agent in pure Python (stdlib only). Routes tasks to the right model by difficulty, chains models (draft → critique → revise), and compares the same prompt across models side by side. Built-in DeepSeek Flash and Pro; any OpenAI-compatible endpoint works via config.
 
